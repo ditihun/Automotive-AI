@@ -1,0 +1,5 @@
+{
+  "name": "Car Sketch Volumizer",
+  "description": "Upload a car sketch and this AI tool will transform it into a black and white image with a strong sense of volume, perfect for use in 3D modeling AI tools.",
+  "requestFramePermissions": []
+}
